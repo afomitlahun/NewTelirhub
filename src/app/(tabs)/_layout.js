@@ -26,10 +26,11 @@ const { color} = useTheme();
       />
       <Tabs.Screen
         name="categories"
+       
         options={{
           headerShown: false,
           tabBarIcon: ({ color, focused }) => (
-            <Ionicons name={focused ? 'grid' : 'grid-outline'} size={24} color={color} />
+            <Ionicons name={focused ? '	clipboard' : 'clipboard-outline'} size={24} color={color} />
           ),
         }}
       />
@@ -38,7 +39,7 @@ const { color} = useTheme();
         options={{
           headerShown: false,
           tabBarIcon: ({ color, focused }) => (
-            <Ionicons name={focused ? 'heart' : 'heart-outline'} size={24} color={color} />
+            <Ionicons name={focused ? 'wallet' : 'cash-outline'} size={24} color={color} />
           ),
         }}
       />
@@ -47,7 +48,7 @@ const { color} = useTheme();
   options={{
     headerShown: false,
     tabBarIcon: ({ color, focused }) => (
-      <Ionicons name={focused ? 'person' : 'person-outline'} size={24} color={color} />
+      <Ionicons name={focused ? 'ellipsis-horizontal-circle' : 'ellipsis-horizontal-circle-outline'} size={24} color={color} />
     ),
   }}
 />

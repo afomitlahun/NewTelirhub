@@ -27,7 +27,7 @@ const accent = isDark ? '#5e5757' : '#0077CC';
                 
   }
 };
-    
+   
   return (
     <SafeAreaView style={[styles.container,{backgroundColor:color.background}]}>
      
