@@ -2,87 +2,88 @@ export const darkStatusBar = 'dark'
 export const lightStatusBar = 'light'
 
 export const darkTheme = {
+  // Very dark purple background (TailorHub design)
+  background: '#0F0A1F',
 
-  // Deep Navy background - Calm and professional for deep focus
-  background: '#0B121E',
-  
-  // Slightly lighter Blue-Gray for cards and elevated panels
-  surface: '#1A2332',
-  
-  // Primary brand color - Cyan/Light Blue for clarity and "Start" button
-  primary: '#80CAFF',
-  
-  // Deep Blue text/icons for use on top of the primary light blue
-  onPrimary: '#003258',
-  
-  // Muted Blue-Gray for inactive timer tracks or progress backgrounds
-  secondaryContainer: '#2C394B',
-  
-  // Subtle cool-gray outlines for inputs and dividers
-  outline: '#414E62',
-  
-  // Main timer digits - Off-white with a hint of blue to prevent glare
-  textPrimary: '#E1E9F5',
-  
+  // Slightly lighter purple for dark cards and panels
+  surface: '#1E1535',
+
+  // Light lavender card used for the white Quick Action cards
+  card: '#F3EFFA',
+
+  // Dark text to place on top of the light `card`
+  onCard: '#1A1033',
+
+  // Main brand purple - buttons, icons, highlights
+  primary: '#7C5CF0',
+
+  // Text/icons on top of the primary purple
+  onPrimary: '#FFFFFF',
+
+  // Muted purple for inactive tracks, chips, progress backgrounds
+  secondaryContainer: '#2D2250',
+
+  // Subtle purple outlines for inputs and dividers
+  outline: '#3A2D5C',
+
+  // Main text - near white
+  textPrimary: '#F5F3FF',
+
   // Muted labels and secondary text
-  textSecondary: '#94A3B8',
+  textSecondary: '#B8B0D0',
 
-  // Tertiary text for less important information, like session counts or break times
-  textTertiary: '#64748B',
+  // Tertiary text for less important info
+  textTertiary: '#8A80A8',
 
-  
-  // Urgent actions - Soft Coral/Red for "Stop" or "Reset"
-  error: '#FF8A8A',
-  
-  // Light Blue overlay for button press effects
-  ripple: 'rgba(128, 202, 255, 0.12)',
+  // Errors and expenses
+  error: '#EF4444',
 
-  // Success state - Soft Teal/Green for completed sessions
-  success: '#66BB6A',
-  
-  // Warning state - Muted Amber for break alerts or low battery
-  warning: '#FFCC80'
+  // Purple overlay for press effects
+  ripple: 'rgba(124, 92, 240, 0.15)',
+
+  // Success (Delivered, Income)
+  success: '#22C55E',
+
+  // Warning (Pending)
+  warning: '#F59E0B'
 }
 
 export const lightTheme = {
-  background: '#84c2ff',
-  
-  // Pure white for cards to create a subtle lift against the background
+  // Soft lavender background
+  background: '#EDE7FB',
+
+  // Pure white cards
   surface: '#FFFFFF',
-  
-  // Primary brand color - A slightly deeper blue for better contrast on light backgrounds
-  primary: '#0077CC',
-  
-  // White text/icons for use on top of the primary blue button
+
+  // Light lavender card for Quick Actions
+  card: '#F3EFFA',
+
+  onCard: '#1A1033',
+
+  // Deeper purple for better contrast on light backgrounds
+  primary: '#6D4AE0',
+
   onPrimary: '#FFFFFF',
-  
-  // Soft blue-gray for inactive tracks or background progress bars
-  secondaryContainer: '#E2E8F0',
-  
-  // Light gray-blue for input borders and subtle dividers
-  outline: '#CBD5E1',
-  
-  // Main timer digits - Deep slate for maximum legibility
-  textPrimary: '#0F172A',
-  
-  // Muted labels and secondary text (Slate 500)
-  textSecondary: '#64748B',
 
-  // Tertiary text for less important info (Slate 400)
-  textTertiary: '#94A3B8',
-  
-  // Urgent actions - Vibrant Red for "Stop" or "Reset"
+  secondaryContainer: '#E4DCF7',
+
+  outline: '#ad9d9d',
+
+  textPrimary: '#1A1033',
+
+  textSecondary: '#5B5075',
+
+  textTertiary: '#8A80A8',
+
   error: '#DC2626',
-  
-  // Blue overlay for button press ripples
-  ripple: 'rgba(0, 119, 204, 0.08)',
 
-  // Success state - Professional green for completed sessions
+  ripple: 'rgba(109, 74, 224, 0.10)',
+
   success: '#16A34A',
-  
-  // Warning state - Clear amber for break alerts
+
   warning: '#D97706'
 }
+
 const themes = {
   light: lightTheme,
   dark: darkTheme,

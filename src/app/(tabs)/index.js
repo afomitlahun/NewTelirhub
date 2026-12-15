@@ -1,4 +1,4 @@
-import { StyleSheet, Text, View, Button, TouchableOpacity, ScrollView, Pressable } from 'react-native';
+import { StyleSheet, Text, View, Button, TouchableOpacity, ScrollView, Pressable, Image } from 'react-native';
 import { TextInput } from 'react-native-paper';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useState } from 'react';
@@ -6,6 +6,8 @@ import { StatusBar } from 'expo-status-bar';
 import { router } from 'expo-router';
 import { useTasks } from '../../contexts/taskContets';
 import useTheme from '../../store/useTheme';
+import FontAwesome6 from '@expo/vector-icons/FontAwesome6';
+
 
 export default function Home() {
 
@@ -32,10 +34,28 @@ export default function Home() {
     <SafeAreaView style={[styles.container, { backgroundColor: color.background }]}>
 
       <View style={[styles.header, { backgroundColor: color.background }]}>
-
+        <Image source={require('../../../assets/pp.jpg')} style={{ width: 100, height: 100, borderRadius: 50 }} />
+        <View style={{ marginLeft: 20, justifyContent: 'center' }}>
+          <Text style={{ fontSize: 25, fontFamily: 'bold' }}>Hello,Eden</Text>
+          <Text style={{ fontSize: 18 }}>Tailer Shop Owner</Text>
+        </View>
       </View>
-      <View style={styles.inputcontainer}>
+      <View style={{padding:20,borderRadius:15,marginHorizontal:20, backgroundColor: color.primary, borderWidth: 1, borderColor: color.outline, flexDirection: 'row', alignItems: 'center', padding: 8, justifyContent: 'space-around' }}>
+        <View>
+          <Text> Today's income</Text>
+          <View style={{marginTop: 15,flexDirection: 'row', alignItems: 'center'}}><FontAwesome6 name="sack-dollar" size={24} color="black" />
+            <Text style={{marginLeft: 10,fontWeight: 'bold',fontSize: 20}}>2,500</Text>
+          </View>
 
+        </View>
+        <View style={{ height: 50, borderWidth: 1, borderColor: color.outline }}></View>
+        <View>
+          <Text> Pending Orders</Text>
+          <View style={{marginTop: 15,flexDirection:'row',alignItems:'center'}}><FontAwesome6 name="shirt" size={24} color="black" />
+            <Text style={{marginLeft: 10,fontWeight: 'bold',fontSize: 20}}>2,500</Text>
+          </View>
+
+        </View> 
       </View>
 
       <ScrollView style={{ padding: 20 }} contentContainerStyle={{ gap: 20 }} >
@@ -51,7 +71,7 @@ export default function Home() {
             }}
           >
             <Text style={[styles.taskText1, { color: color.textSecondary }]}>
-              {index + 1}
+              hello eden
             </Text>
 
             <Text
@@ -77,6 +97,7 @@ const styles = StyleSheet.create({
 
   },
   header: {
+    flexDirection: 'row',
     padding: 20,
   },
   headerTitle: {
