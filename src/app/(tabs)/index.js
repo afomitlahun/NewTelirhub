@@ -7,7 +7,8 @@ import { router } from 'expo-router';
 import { useTasks } from '../../contexts/taskContets';
 import useTheme from '../../store/useTheme';
 import FontAwesome6 from '@expo/vector-icons/FontAwesome6';
-
+import Foundation from '@expo/vector-icons/Foundation';
+import Entypo from '@expo/vector-icons/Entypo';
 
 export default function Home() {
 
@@ -36,7 +37,7 @@ export default function Home() {
       <View style={[styles.header, { backgroundColor: color.background }]}>
         <Image source={require('../../../assets/pp.jpg')} style={{ width: 100, height: 100, borderRadius: 50 }} />
         <View style={{ marginLeft: 20, justifyContent: 'center' }}>
-          <Text style={{ fontSize: 25, fontFamily: 'bold' }}>Hello,Eden</Text>  
+          <Text style={{ fontSize: 25, fontFamily: 'bold' }}>Hello,Eden</Text>
           <Text style={{ fontSize: 18 }}>Tailer Shop Owner</Text>
         </View>
       </View>
@@ -60,18 +61,39 @@ export default function Home() {
 
         </View>
       </View>
-      <View style={{marginTop:20,marginLeft:15 ,flexDirection:'row', alignItems:'center', paddingRight:50}}>
-        <Text style={{ fontSize: 25, fontFamily: 'bold',justifyContent: 'space-around' }}>
+      <View style={{ marginTop: 20, marginLeft: 15, flexDirection: 'row', alignItems: 'center', paddingRight: 50 }}>
+        <Text style={{ fontSize: 25, fontFamily: 'bold', justifyContent: 'space-around' }}>
           Quick Actions
         </Text>
-         <Text style={{fontSize: 19,paddingHorizontal:105}}  >See All</Text>
+        <Text style={{ fontSize: 19, paddingHorizontal: 105 }}  >See All</Text>
       </View>
-      <View>
-        <View> 
-          <Text> New oder</Text>
-          <FontAwesome6 name="shirt" size={24} color="black" />
+      <View style={{marginTop: 20, flexDirection:'row',padding: 4,justifyContent: 'space-around'}}>
+        <View style={{ justifyContent: 'space-around', }}>
+          <FontAwesome6   name="shirt" size={24} color="black" style={{paddingLeft:20}}/>
+           <Text style={{fontSize: 19, fontWeight: 'bold'}}> New oder</Text>
+        </View>
+        <View style={{ justifyContent: 'space-around', }}>
+          <FontAwesome6   name="users" size={24} color={color.primary} style={{paddingLeft:40}}/>
+           <Text style={{fontSize: 19, fontWeight: 'bold'}}> Add Customer</Text>
         </View>
       </View>
+      
+      <View style={{marginTop: 20, flexDirection:'row',padding: 4,justifyContent: 'space-around'}}>
+        <View style={{ justifyContent: 'space-around', }}>
+          <Foundation name="clipboard-notes" size={24} color="black"  style={{paddingLeft:40}} />
+           <Text style={{fontSize: 19, fontWeight: 'bold'}}> View Orders</Text>
+        </View>
+        <View style={{ justifyContent: 'space-around', }}>
+         <Entypo name="bar-graph" size={24} color="black"  style={{paddingLeft:40}}/>
+           <Text style={{fontSize: 19, fontWeight: 'bold'}}> Reports</Text>
+        </View>
+      </View>
+      
+      <View style={{flexDirection:'row', justifyContent:'space-around',allignItems:'center',marginTop:30}}>
+        <Text style={{fontSize:25,fontFamily:'bold'}}>Recent Orders</Text>
+        <Text style={{fontSize:19}} >See All</Text>
+      </View>
+      
       <ScrollView style={{ padding: 20 }} contentContainerStyle={{ gap: 20 }} >
         {tasks.map((task, index) => (
           <Pressable
